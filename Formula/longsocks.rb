@@ -7,22 +7,22 @@ class Longsocks < Formula
   on_macos do
     on_intel do
       url "https://github.com/cloudygreybeard/longsocks/releases/download/v#{version}/longsocks_#{version}_darwin_amd64.tar.gz"
-      sha256 "6433c6f8df277ec2fc23de7eca6b2829213a7258e6448a0898b80f51046c29c8"
+      sha256 "5c236c605596e58ad8164a552bded182458d32b27d634ca1e0fc2144b799bc5b"
     end
     on_arm do
       url "https://github.com/cloudygreybeard/longsocks/releases/download/v#{version}/longsocks_#{version}_darwin_arm64.tar.gz"
-      sha256 "baf32b5e963833e7273e299e20ef46306234b62ba74ca41e89980cb8c4fee898"
+      sha256 "bf51090cb0ff0f1a5a897b309c5ade341b9ac06ae482dac395c316758a502ae4"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/cloudygreybeard/longsocks/releases/download/v#{version}/longsocks_#{version}_linux_amd64.tar.gz"
-      sha256 "ce74c88905bf9756fb5db21ec93284a0af65dc47ae1368aeae0786a7a7fc6984"
+      sha256 "adc52711da25e9f31100456e3b9d9079d600c6a374501f6d058afda50846bb0d"
     end
     on_arm do
       url "https://github.com/cloudygreybeard/longsocks/releases/download/v#{version}/longsocks_#{version}_linux_arm64.tar.gz"
-      sha256 "5df138eb61721dc03b13ba78ac95b1ee3a71e18780269b9792cadec1af2b1c70"
+      sha256 "392f3a3e1400939d630f84a71d87936e8f2dffc17b6acf8fda501ae91d0cb89b"
     end
   end
 
