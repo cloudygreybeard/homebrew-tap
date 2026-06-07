@@ -1,30 +1,29 @@
 class Kubefs < Formula
   desc "Mount Kubernetes objects as a FUSE filesystem"
   homepage "https://github.com/cloudygreybeard/kubefs"
-  version "0.1.0"
+  version "0.2.0"
   license "Apache-2.0"
 
-  on_macos do
-    on_intel do
-      url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_darwin_amd64.tar.gz"
-      sha256 "284fb386e42982c64b751c35adda86f98bfdab41c4656f064e57a59db27d055a"
+    on_macos do
+      on_intel do
+        url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_darwin_amd64.tar.gz"
+        sha256 "a63c621f45ebdda0c9888bdd7ff09e11cec04d802149dff7fdc5bb6c9f7b49e5"
+      end
+      on_arm do
+        url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_darwin_arm64.tar.gz"
+        sha256 "c7cdefe486bfc5ea7cad9044e5275613d358c0cd7c0295267f3c96f5aed1a442"
+      end
     end
-    on_arm do
-      url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_darwin_arm64.tar.gz"
-      sha256 "765ccd283f86b2915e1f1f19c5d78a56d228042a34f16e28783e6985010b8cff"
+    on_linux do
+      on_intel do
+        url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_linux_amd64.tar.gz"
+        sha256 "7b9e03f5c782423f2c2052baaf594593b5c34bbf049e134c62edcfe607d18d56"
+      end
+      on_arm do
+        url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_linux_arm64.tar.gz"
+        sha256 "26158e0fc1451caf98ac3866b5c3d1debff8db7f66daec2f088b138e2bf75f54"
+      end
     end
-  end
-
-  on_linux do
-    on_intel do
-      url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_linux_amd64.tar.gz"
-      sha256 "98c80489e185ce823469505f5529793dfe77b8c0cf496ec4b47b2afe1e7cda91"
-    end
-    on_arm do
-      url "https://github.com/cloudygreybeard/kubefs/releases/download/v#{version}/kubefs_#{version}_linux_arm64.tar.gz"
-      sha256 "a3a0387d9a0cd022864117d8e65a1902d6d00e15036cd2461aee15064cf74d5a"
-    end
-  end
 
   def install
     bin.install "kubefs"
