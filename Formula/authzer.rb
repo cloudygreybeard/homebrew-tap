@@ -1,27 +1,27 @@
 class Authzer < Formula
   desc "Config-driven web access authz management via CDP"
   homepage "https://github.com/cloudygreybeard/authzer"
-  version "0.5.1"
+  version "0.6.0"
   license "Apache-2.0"
 
     on_macos do
       on_intel do
         url "https://github.com/cloudygreybeard/authzer/releases/download/v#{version}/authzer_#{version}_darwin_amd64.tar.gz"
-        sha256 "38ab3f90005f6c6e9a02d10e9ba2372c1798446b382794462044cee783909c20"
+        sha256 "cb716c11d477689c1d8eb87e98d6d6524265fba355d1af8e077d0bb8a5036724"
       end
       on_arm do
         url "https://github.com/cloudygreybeard/authzer/releases/download/v#{version}/authzer_#{version}_darwin_arm64.tar.gz"
-        sha256 "eb300082a86b8feccf317ce63d2003f4c32850ab10f7ca8e2a36ca78ad7d1d4f"
+        sha256 "059da13facb938a458b3ad3679c584b55ffc160596cbda11afcd7a9f0c0c44da"
       end
     end
     on_linux do
       on_intel do
         url "https://github.com/cloudygreybeard/authzer/releases/download/v#{version}/authzer_#{version}_linux_amd64.tar.gz"
-        sha256 "493a17bbeadc3df6234d1a86ff60113a31a7a34460cc532031d4dc61801dfea6"
+        sha256 "72eed488c3e58918959d3c43f8ca7b10af14614aba2162096b6ebd1bb4039376"
       end
       on_arm do
         url "https://github.com/cloudygreybeard/authzer/releases/download/v#{version}/authzer_#{version}_linux_arm64.tar.gz"
-        sha256 "016d8f67e3998598dc43595d4db3b5731e8a7c9e611fcb72efc25f88430db344"
+        sha256 "a0e9a63cb8c79c2d08f37c6d02697571d919916f0b516b3173ac3a2ac1fe740a"
       end
     end
 
