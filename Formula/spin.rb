@@ -2,27 +2,27 @@ class Spin < Formula
   desc "Randomly pick an item from a list with a spinning text display"
   homepage "https://github.com/cloudygreybeard/spin"
   license "Apache-2.0"
-  version "0.1.0"
+  version "1.0.0"
 
   on_macos do
     on_intel do
       url "https://github.com/cloudygreybeard/spin/releases/download/v#{version}/spin_#{version}_darwin_amd64.tar.gz"
-      sha256 "b9c777ac36cef117a01b38663fea4587cac0191a0fab6f461fc6e9f416eab952"
+      sha256 "268a55c4da59184173202ef6b59563caf8c5d8738b95ea1684ea80f0085b0061"
     end
     on_arm do
       url "https://github.com/cloudygreybeard/spin/releases/download/v#{version}/spin_#{version}_darwin_arm64.tar.gz"
-      sha256 "b8fa6b7b9961f1e71cd8375e04f8e0eb4a9c21f398b583f8a07b0b95d5afbd40"
+      sha256 "868ca034933c6b2ed7c8045b7cf55b7daacf94db2ef06743c750dbc9648d46cc"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/cloudygreybeard/spin/releases/download/v#{version}/spin_#{version}_linux_amd64.tar.gz"
-      sha256 "a65f5b565d74359ca05f0141eb8e792da5f9193b6e09d9bbeaf072ea79990eea"
+      sha256 "7fbdd38b482f58b511637a72720601850e62e4634c3a4dc5076c8e78878954ef"
     end
     on_arm do
       url "https://github.com/cloudygreybeard/spin/releases/download/v#{version}/spin_#{version}_linux_arm64.tar.gz"
-      sha256 "76b72125a35ce90682271d89813393683d27b12917a6e38ed611b97a8c565611"
+      sha256 "1bbd3c387180100587063287a38c087b8249b494401b39793ed56ae8ab74d631"
     end
   end
 
