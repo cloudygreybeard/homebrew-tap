@@ -206,7 +206,9 @@ jobs:
           echo "$EOF" >> $GITHUB_OUTPUT
 
           if [ -n "$CUSTOM_TEST" ]; then
-            echo "test_block=${CUSTOM_TEST}" >> $GITHUB_OUTPUT
+            echo "test_block<<$EOF" >> $GITHUB_OUTPUT
+            echo "$CUSTOM_TEST" >> $GITHUB_OUTPUT
+            echo "$EOF" >> $GITHUB_OUTPUT
           else
             echo "test_block=assert_match version.to_s, shell_output(\"#{bin}/${BINARY} version\")" >> $GITHUB_OUTPUT
           fi
@@ -232,7 +234,9 @@ jobs:
           echo "$EOF" >> $GITHUB_OUTPUT
 
           if [ -n "$CUSTOM_TEST" ]; then
-            echo "test_block=${CUSTOM_TEST}" >> $GITHUB_OUTPUT
+            echo "test_block<<$EOF" >> $GITHUB_OUTPUT
+            echo "$CUSTOM_TEST" >> $GITHUB_OUTPUT
+            echo "$EOF" >> $GITHUB_OUTPUT
           else
             echo "test_block=system \"#{bin}/${BINARY}\", \"--version\"" >> $GITHUB_OUTPUT
           fi
